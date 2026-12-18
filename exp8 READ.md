@@ -1,4 +1,4 @@
-# EXPERIMENT 2: Arduino Digital and Analog I/O Programming
+# EXPERIMENT 8: Arduino Digital and Analog I/O Programming
 
 ## Aim
 To read a digital push button, control an LED, read an analog potentiometer, and generate a variable LED brightness signal.
