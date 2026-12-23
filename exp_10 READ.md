@@ -1,4 +1,4 @@
-# EXPERIMENT 14: Web-Based HMI for Smart Automation
+# EXPERIMENT 10: Web-Based HMI for Smart Automation
 
 ## Aim
 To design and demonstrate a browser-based Human Machine Interface (HMI) displaying real-time process values, machine status indicators, alarms, and operator control commands.
